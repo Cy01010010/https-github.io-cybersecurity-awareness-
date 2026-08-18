@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersecurity Awareness Simulation</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #eef2f7;
+      color: #17202a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 650px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.12);
+      overflow: hidden;
+    }
+    .header {
+      background: #b42318;
+      color: white;
+      padding: 28px;
+      text-align: center;
+    }
+    .warning-icon { font-size: 48px; }
+    .header h1 { margin: 10px 0 0; font-size: 28px; }
+    .content { padding: 30px; }
+    .alert {
+      border: 1px solid #f0b8b2;
+      background: #fff5f4;
+      border-radius: 10px;
+      padding: 18px;
+      margin-bottom: 22px;
+    }
+    .alert strong { color: #b42318; }
+    .fake-link {
+      display: block;
+      margin: 16px 0;
+      padding: 14px;
+      background: #f5f7fa;
+      border: 1px dashed #9aa4b2;
+      border-radius: 8px;
+      color: #b42318;
+      word-break: break-all;
+      font-family: monospace;
+    }
+    button {
+      width: 100%;
+      border: 0;
+      border-radius: 9px;
+      padding: 14px;
+      background: #1f2937;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover { background: #111827; }
+    .result {
+      display: none;
+      padding: 28px 30px 32px;
+      background: #f0fdf4;
+      border-top: 1px solid #bbf7d0;
+    }
+    .result h2 { color: #166534; margin-top: 0; }
+    .signs {
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: #667085;
+      margin-top: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <section class="header">
+      <div class="warning-icon">⚠️</div>
+      <h1>Security Alert</h1>
+    </section>
+
+    <section class="content">
+      <div class="alert">
+        <strong>URGENT: Your account requires verification!</strong>
+        <p>
+          We detected unusual activity on your account. Verify your account
+          immediately to prevent temporary restrictions.
+        </p>
+
+        <div class="fake-link">
+          https://account-security.example/verify
+        </div>
+
+        <p><strong>You have 24 hours to complete the verification.</strong></p>
+      </div>
+
+      <button onclick="showAwareness()">
+        Continue to Security Awareness Lesson
+      </button>
+
+      <div class="footer">
+        Academic cybersecurity awareness simulation
+      </div>
+    </section>
+
+    <section class="result" id="result">
+      <h2>🛡️ CYBERSECURITY AWARENESS SIMULATION</h2>
+
+      <p>
+        This was only an academic simulation.
+        No passwords, personal information, or other sensitive data were collected.
+      </p>
+
+      <p><strong>Did you recognize the warning signs?</strong></p>
+
+      <ul class="signs">
+        <li><strong>Urgency:</strong> The message pressured you to act quickly.</li>
+        <li><strong>Threat:</strong> It suggested your account could be restricted.</li>
+        <li><strong>Suspicious link:</strong> The link was not an official service domain.</li>
+        <li><strong>Request for verification:</strong> Scammers often use this tactic to steal account information.</li>
+        <li><strong>Emotional pressure:</strong> Fear and urgency can make people click before checking.</li>
+      </ul>
+
+      <p>
+        <strong>Remember:</strong> Stop, check the sender and website address,
+        and never enter your password into a suspicious link.
+      </p>
+    </section>
+  </main>
+
+  <script>
+    function showAwareness() {
+      document.getElementById("result").style.display = "block";
+      document.getElementById("result").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    }
+  </script>
+
+</body>
+</html>
